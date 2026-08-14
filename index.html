@@ -92,6 +92,45 @@
       </div>
     </section>
 
+    <section class="audience-strip" aria-label="Built for">
+      <span>Built for</span>
+      <b>Hack The Box</b><i></i><b>TryHackMe</b><i></i><b>OSCP-style labs</b><i></i><b>Research targets</b>
+    </section>
+
+    <section id="product" class="story section-pad">
+      <div class="container two-col">
+        <div class="story-copy">
+          <p class="eyebrow">The problem</p>
+          <h2>Your best technique should not disappear into yesterday’s notes.</h2>
+          <p>Most security work ends up scattered across terminals, screenshots, markdown files, and memory. That makes the next target feel like starting over.</p>
+          <ul class="check-list">
+            <li>Capture the reasoning behind a command, not just the command.</li>
+            <li>Keep evidence tied to the exact phase and hypothesis.</li>
+            <li>Promote proven work into a reusable technique library.</li>
+          </ul>
+        </div>
+        <div class="before-after" aria-label="From scattered work to reusable methodology">
+          <div class="panel before">
+            <div class="panel-head"><span>Without XYVEX</span><small>Scattered work</small></div>
+            <div class="loose-note n1">nmap -sC -sV</div>
+            <div class="loose-note n2">why did SMB work?</div>
+            <div class="loose-note n3">screenshot_42.png</div>
+            <div class="loose-note n4">TODO: remember this</div>
+          </div>
+          <div class="arrow-bridge" aria-hidden="true">→</div>
+          <div class="panel after">
+            <div class="panel-head"><span>With XYVEX</span><small>Reusable method</small></div>
+            <div class="method-card">
+              <div class="method-title"><span class="code-badge">&lt;/&gt;</span><div><b>Anonymous SMB Enumeration</b><small>Technique · SMB</small></div></div>
+              <code>smbclient -L //&lt;TARGET_IP&gt; -N</code>
+              <p>Use after SMB is confirmed open and guest access may be enabled.</p>
+              <div class="chips"><span>SMB</span><span>Enumeration</span><span>Reusable</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
 </main>
 </body>
 </html>
