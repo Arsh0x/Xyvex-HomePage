@@ -173,6 +173,67 @@
       </div>
     </section>
 
+    <section id="library" class="feature section-pad">
+      <div class="container feature-row">
+        <div class="feature-copy">
+          <p class="eyebrow">Reusable technique library</p>
+          <h2>Save the pattern, not the target.</h2>
+          <p>Turn target-specific work into reusable knowledge by replacing one-off values with parameters, keeping context, and tagging by service and phase.</p>
+          <div class="feature-points">
+            <div><span>01</span><p><b>Parameterize commands</b><br/>Convert a working command into a reusable target template.</p></div>
+            <div><span>02</span><p><b>Keep prerequisites</b><br/>Remember when the technique applies and what conditions need to be true.</p></div>
+            <div><span>03</span><p><b>Reuse inside the next box</b><br/>Bring a technique back into an active workspace without losing context.</p></div>
+          </div>
+        </div>
+        <div class="product-window">
+          <div class="window-bar"><span></span><span></span><span></span><b>Library</b></div>
+          <div class="library-layout">
+            <aside>
+              <b>Collections</b>
+              <a class="active" href="#">All techniques <span>18</span></a>
+              <a href="#">Enumeration <span>7</span></a>
+              <a href="#">Initial Access <span>5</span></a>
+              <a href="#">Privilege Escalation <span>6</span></a>
+            </aside>
+            <div class="library-main">
+              <div class="search">Search your methodology… <kbd>⌘ K</kbd></div>
+              <div class="technique-full">
+                <div class="tech-head"><span class="code-badge">&lt;/&gt;</span><div><b>Anonymous SMB Enumeration</b><small>Technique · SMB</small></div><span class="status">Verified</span></div>
+                <code>smbclient -L //&lt;TARGET_IP&gt; -N</code>
+                <p>Quickly test whether SMB allows unauthenticated or guest enumeration of shares.</p>
+                <div class="chips"><span>SMB</span><span>Enumeration</span><span>Linux</span></div>
+              </div>
+              <div class="technique-full compact"><div class="tech-head"><span class="code-badge">&lt;/&gt;</span><div><b>Recursive Web Content Discovery</b><small>Technique · HTTP</small></div></div></div>
+              <div class="technique-full compact"><div class="tech-head"><span class="code-badge">&lt;/&gt;</span><div><b>SUID Binary Triage</b><small>Technique · Linux</small></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature section-pad alt-feature">
+      <div class="container feature-row reverse">
+        <div class="feature-copy">
+          <p class="eyebrow">Non-linear by design</p>
+          <h2>Your attack path is not a checklist.</h2>
+          <p>Real targets loop. You re-enumerate after access, revisit hypotheses, collect evidence late, and jump between phases. XYVEX keeps that structure without forcing a rigid step-by-step flow.</p>
+          <div class="quote-card">“The workspace follows the investigation instead of pretending every box is linear.”</div>
+        </div>
+        <div class="phase-map" aria-label="Example non-linear attack workflow">
+          <div class="phase p1">Recon</div>
+          <div class="phase p2">Service Enumeration</div>
+          <div class="phase p3">Attack Hypotheses</div>
+          <div class="phase p4">Exploitation Attempts</div>
+          <div class="phase p5 accent">Initial Access</div>
+          <div class="phase p6">Re-enumeration</div>
+          <div class="phase p7">Privilege Escalation</div>
+          <svg viewBox="0 0 700 360" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M110,68 C210,20 260,70 320,105"/><path d="M350,120 C430,120 500,80 560,120"/><path d="M565,130 C640,160 615,220 530,232"/><path d="M500,245 C415,300 330,286 275,230"/><path d="M250,218 C160,180 125,195 105,255"/><path class="loop" d="M105,255 C55,180 65,115 110,68"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
 </main>
 </body>
 </html>
