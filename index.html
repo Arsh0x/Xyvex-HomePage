@@ -234,6 +234,68 @@
       </div>
     </section>
 
-</main>
+    <section class="workspace-section section-pad muted-section">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow">One box, one operational workspace</p>
+          <h2>Keep the target understandable while it evolves.</h2>
+          <p>Overview, Worklog, Checklist, Evidence, and Writeup stay connected to the same engagement.</p>
+        </div>
+        <div class="workspace-window">
+          <div class="workspace-sidebar">
+            <div class="ws-brand"><span class="brand-mark small"><span></span><span></span><span></span><span></span></span> XYVEX</div>
+            <div class="target-title"><small>ACTIVE BOX</small><b>Cicada</b><span>10.10.11.35</span></div>
+            <a class="active" href="#">Overview</a><a href="#">Worklog</a><a href="#">Checklist</a><a href="#">Evidence</a><a href="#">Writeup</a>
+          </div>
+          <div class="workspace-main">
+            <div class="ws-top"><div><small>Hack The Box · Easy</small><h3>Cicada</h3></div><span class="active-pill">Active</span></div>
+            <div class="overview-grid">
+              <div class="overview-card wide"><small>Current phase</small><b>Service Enumeration</b><div class="timeline"><span class="done"></span><span class="done"></span><span class="active"></span><span></span><span></span><span></span></div></div>
+              <div class="overview-card"><small>Objective</small><b>Gain root</b><p>Last update 14:43</p></div>
+              <div class="overview-card"><small>Evidence</small><b>12 items</b><p>4 screenshots · 8 outputs</p></div>
+              <div class="overview-card wide"><div class="card-head"><b>Recent worklog</b><a href="#">Open worklog</a></div><div class="activity"><span>14:37</span><p><b>SMB share discovered</b><br/>Found accessible <code>backups</code> share via guest session.</p></div><div class="activity"><span>14:43</span><p><b>New hypothesis</b><br/>Search backup archives for reusable credentials.</p></div></div>
+              <div class="overview-card"><div class="card-head"><b>Saved technique</b></div><code>smbclient -L //&lt;TARGET_IP&gt; -N</code><div class="chips"><span>SMB</span><span>Enumeration</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-pad">
+      <div class="container faq-grid">
+        <div><p class="eyebrow">FAQ</p><h2>Built for real practice, not prettier notes.</h2><p class="faq-intro">The goal is to preserve operational knowledge without turning security work into a rigid form-filling exercise.</p></div>
+        <div class="accordion">
+          <details open><summary>Is XYVEX a note-taking app?</summary><p>No. Notes are only one part of the workspace. XYVEX is organized around the target, attack phases, hypotheses, evidence, outcomes, and reusable techniques.</p></details>
+          <details><summary>Does it force a linear pentesting workflow?</summary><p>No. You can revisit phases, re-enumerate after access, keep multiple hypotheses alive, and move between areas as the investigation changes.</p></details>
+          <details><summary>Can I reuse commands across machines?</summary><p>Yes. Proven commands and methods can be converted into parameterized techniques and pulled from the Library into a future workspace.</p></details>
+          <details><summary>Who is XYVEX for?</summary><p>It is designed for CTF players, pentesters, OSCP-style learners, and security researchers who want a repeatable methodology instead of disconnected notes.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="start" class="final-cta section-pad">
+      <div class="cta-panel section-grid">
+        <div class="hero-grid-bg"></div>
+        <div class="cta-content">
+          <span class="brand-mark large"><span></span><span></span><span></span><span></span></span>
+          <p class="eyebrow">Build a methodology that compounds</p>
+          <h2>Stop solving the same problem from scratch.</h2>
+          <p>Turn every target into a better starting point for the next one.</p>
+          <a class="btn btn-primary btn-lg" href="#signin">Start your workspace</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span class="brand-word">XYVEX</span></a><p>Operational knowledge for offensive security.</p></div>
+      <div><b>Product</b><a href="#product">Overview</a><a href="#how">How it works</a><a href="#library">Library</a></div>
+      <div><b>Resources</b><a href="#">Documentation</a><a href="#">Changelog</a><a href="#">Community</a></div>
+      <div><b>Company</b><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a></div>
+    </div>
+    <div class="container copyright">© 2026 XYVEX. Built for people who learn by breaking things.</div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
