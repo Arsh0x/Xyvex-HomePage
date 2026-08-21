@@ -1,0 +1,2 @@
+const menuBtn=document.querySelector('.mobile-menu');const mobileNav=document.querySelector('#mobile-nav');
+if(menuBtn&&mobileNav){menuBtn.addEventListener('click',()=>{const open=menuBtn.getAttribute('aria-expanded')==='true';menuBtn.setAttribute('aria-expanded',String(!open));mobileNav.hidden=false;mobileNav.classList.toggle('show',!open);if(open)mobileNav.hidden=true;});mobileNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menuBtn.setAttribute('aria-expanded','false');mobileNav.classList.remove('show');mobileNav.hidden=true;}));}
